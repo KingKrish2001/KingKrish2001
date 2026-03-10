@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi there 👋 I'm Krish
 
-<!--
-**KingKrish2001/KingKrish2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software & Intelligent Systems Undergraduate | 💻 Aspiring Software Developer | 🎨 Graphic Designer  
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I am passionate about technology, programming, and creative design. I enjoy learning new digital skills and building projects while improving my development knowledge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+- 🎓 Undergraduate in **Software & Intelligent Systems**
+- 🎓 ICT Diploma Graduate
+- 💻 Interested in **Software Development and UI Design**
+- 🎨 Experienced in **Graphic Design (Adobe Illustrator & Photoshop)**
+- 🧠 Always learning new technologies and improving my skills
+
+---
+
+### 🛠️ Skills & Tools
+- **Languages:** HTML, CSS, JavaScript, Python, Java, C#
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Visual Studio
+- **Design:** Adobe Illustrator, Adobe Photoshop
+
+---
+
+### ⚡ Fun Fact
+I enjoy combining **technology and creativity** through programming and graphic design.
+
+---
+
+⭐ *Thanks for visiting my GitHub profile!*
